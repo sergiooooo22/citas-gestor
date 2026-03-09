@@ -1,4 +1,5 @@
-import { createRouter, createWebHistory } from 'vue-router'
+import { createRouter, createWebHashHistory } from 'vue-router'
+
 import HomeView from '../components/PAGE/Register.vue'
 import LoginView from '../components/PAGE/Login.vue'
 import Citas from '../components/PAGE/Citas.vue'
@@ -6,9 +7,8 @@ import crearcitas from '../components/PAGE/crearcitas.vue'
 import verperfil from '../components/PAGE/Perfil.vue'
 import Register from '../components/PAGE/Register.vue'
 
-
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
+  history: createWebHashHistory(),
   routes: [
     {
       path: '/',
